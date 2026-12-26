@@ -2,7 +2,7 @@
 
 I build AI agents, automations, integrations and full web applications for businesses, from understanding the problem to running in production.
 
-My work is in private repositories under my company's account, [Alqemika](https://github.com/Alqemika), because it's production code for real businesses. I'm the only developer there, so all the activity you see is mine. I'm happy to open the code in an interview and walk you through the decisions behind it.
+I co-founded [Alqemika](https://github.com/Alqemika), where I develop our products and manage all our repositories. The code runs in production for real businesses, so the repositories are private. I'm happy to open them in an interview and walk you through the decisions behind them.
 
 ## Some of what I've built
 
