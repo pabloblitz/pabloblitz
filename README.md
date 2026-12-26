@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Pablo
 
-<!--
-**pabloblitz/pabloblitz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI agents, automations, integrations and full web applications for businesses, from understanding the problem to running in production.
 
-Here are some ideas to get you started:
+My work is in private repositories under my company, Alqemika, because it's production code for real businesses. I'm happy to open it in an interview and walk you through the code and the decisions behind it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Some of what I've built
+
+- **Sinteva** grades practice exams for Brazil's bar exam with AI. A Shopify purchase creates the account and adds the credits automatically.
+- **Lucrim** is a financial management system for restaurants. It brings sales, expenses and bank statements together.
+- **Invoice integration** with Brazil's tax authority, so companies receive their supplier invoices automatically.
+
+## Tools I use
+
+TypeScript, Python, React, Next.js, PostgreSQL, n8n, Docker and LLM APIs
